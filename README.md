@@ -4,7 +4,9 @@ A comprehensive, offline-capable KYC (Know Your Customer) application built with
 
 ## 🚀 Live Demo
 
-**Repository**: [https://github.com/AnandPandey357/Bharat-KYC](https://github.com/AnandPandey357/Bharat-KYC)
+**🌐 Live Application**: [https://bharat-kyc-nine.vercel.app/](https://bharat-kyc-nine.vercel.app/)
+
+**📂 Repository**: [https://github.com/AnandPandey357/Bharat-KYC](https://github.com/AnandPandey357/Bharat-KYC)
 
 ## 🌟 Key Features
 
